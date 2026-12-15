@@ -1,1 +1,0 @@
-# s2622089-weather-task2
